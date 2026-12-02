@@ -10,6 +10,12 @@
 
 [部署指南](docs/cloudbase-phase-two-setup.md) · [产品说明](SPEC.md) · [真机验收](docs/qa/phase-two-dual-account-checklist.md)
 
+![番茄炒蛋的口述与食谱排版示例。鸡蛋、番茄各两个，油、盐少许。先用中火炒鸡蛋并盛出，再炒番茄，最后合炒加盐。](docs/readme/tomato-eggs.webp)
+
+“少许”也值得记下来。这张食谱页用公开测试里的虚构口述排成，保留了家常做法里的用量和顺序。在小程序里，家人可以编辑整理后的草稿，确认后才保存。[查看这段口述和预期保留的信息](tests/fixtures/recipe-transcripts.sample.json)
+
+离线测试可以核对样例是否把“锅里放少许油”和“加少许盐”列为必留步骤，也覆盖了手动编辑食材和确认已保存版本的操作。[口述样例测试](tests/recipe-evaluation.test.js#L442-L462) · [编辑器测试](tests/recipe-pages.test.js#L475-L502) · [确认草稿测试](tests/recipe-pages.test.js#L1129-L1181)
+
 ## 从一顿家常饭开始
 
 1. **把菜留下来。** 记录菜名、照片、标签和特点，建立家里自己的菜品库；没有照片也能保存。
